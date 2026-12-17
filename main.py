@@ -6,7 +6,9 @@ standard deviation of the hourly returns, and how often the hourly returns were 
 blend is divided by a volatility term that grows faster than the volatility itself, and is then
 scaled by the hit rate, so a name earns a place only when its rise is both smooth and steady.
 The two best names that clear the bar are held, the calmer of the two at a larger share of equity
-than the jumpier one, and the book rebalances every four bars. A name leaves when its blend turns
+than the jumpier one, and the book rebalances every four bars. Each slot is sized at 16 to 18
+percent rather than near the 22 percent cap, because two names that each pay a fee on every shift
+lose more to costs than the extra size ever earns back. A name leaves when its blend turns
 negative, when it is 6.5 percent under its cost, or when the ranking moves on.
 """
 
@@ -24,9 +26,9 @@ VOL_AVERSION = 8.0
 MIN_BARS = 8
 
 HOLDINGS = 2
-WEIGHT_CENTER_BPS = 1900
+WEIGHT_CENTER_BPS = 1600
 WEIGHT_MIN_BPS = 1500
-WEIGHT_MAX_BPS = 2200
+WEIGHT_MAX_BPS = 1800
 REBALANCE_BARS = 4
 DRIFT_BPS = 400
 STOP_BPS = 650
